@@ -3,6 +3,7 @@
    the Windows/VC runtime DLLs, replaces its allocator and its built-in SQLite with ours, then runs:
      0x141056210  CCarDynamicsInit from the database (opened read-only)
      0x141046E00  ComputePI over the PI.xml lap
+     0x141044DA0  the car-stats routine and its performance test (ORACLE_STATS=1)
    usage: oracle <exe> <gamedb.slt> <track.txt> <settings.txt> <car id | @jobfile>...
    prints "label id pi laptime" per car. See README.md. */
 #include <windows.h>
@@ -630,6 +631,25 @@ int main(int argc, char **argv) {
         double pi = ((pifn)AT(0x141046E00))(&in, init, 0.0, laps, NULL, NULL);
         printf("%s %d %.7f %.6f\n", label, id, pi, laps[0]);
         fflush(stdout);
+        if (getenv("ORACLE_STATS")) {   /* the game's whole car-stats routine 0x141044DA0(out, init, 0, 0.0, 0, 0, 1):
+                                           ratings, PI, then CAutomatedCarStats' own test drives (the Sim* columns) */
+            static const struct { int off; const char *name; } cols[] = {
+                {0x00, "SimPeakPower"}, {0x04, "SimPeakAngVel"}, {0x08, "SimPeakTorque"}, {0x0C, "SimPeakTorqueAngVel"},
+                {0x10, "SimRedlineAngVel"}, {0x38, "SimTimeTo60MPH"}, {0x3C, "SimTimeTo100MPH"},
+                {0x40, "SimTimeQuarterMile"}, {0x44, "SimSpeedQuarterMile"}, {0x48, "SimTopSpeed"},
+                {0x4C, "SimBrakeDistance100MPH"}, {0x50, "SimBrakeDistance60MPH"}, {0x54, "SimLatGees60MPH"},
+                {0x58, "SimLatGees120MPH"}, {0x5C, "PI"}, {0x60, "SpeedRating"}, {0x64, "AccelerationRating"},
+                {0x68, "LaunchRating"}, {0x6C, "BrakingRating"}, {0x70, "HandlingRating"}};
+            /* class limits: the routine looks the class up here; only the PI-to-class step uses them */
+            static double classes[8][2] = {{100, 0}, {200, 0}, {300, 0}, {400, 0}, {500, 0}, {600, 0}, {700, 0}, {1e9, 0}};
+            G(void *, 0x14365D6F0) = &in;
+            G(void *, 0x14365D6E0) = classes;
+            unsigned char *out = my_new(0x2000);
+            ((void (*)(void *, void *, int, float, float, int, char))AT(0x141044DA0))(out, init, 0, 0.0f, 0.0f, 0, 1);
+            printf("stats %s", label);
+            for (size_t k = 0; k < sizeof cols / sizeof cols[0]; k++) printf(" %s=%.7g", cols[k].name, *(float *)(out + cols[k].off));
+            printf("\n"); fflush(stdout);
+        }
     }
     return 0;
 }

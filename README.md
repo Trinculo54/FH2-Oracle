@@ -94,12 +94,30 @@ game reads them in, and reads it the way the game does:
   game's own defaults and applies these on top, as the game does. The key names, offsets and types are in
   `settings_keys.json`, read from the game's settings code.
 
+### The game's performance test
+
+With `ORACLE_STATS=1`, the oracle also runs the game's own car-stats routine (0x141044DA0) on each car, the one the
+game runs when you install upgrades. It drives the car through the game's automated tests and prints one more line:
+
+```
+stats <label> SimPeakPower=... SimTimeTo60MPH=... SimTimeQuarterMile=... SimTopSpeed=... PI=... HandlingRating=...
+```
+
+The names are the `Data_Car` columns the game ships with these figures, in the same units (seconds, metres and
+metres per second, radians per second for engine speeds). On stock cars the peak power and torque, the PI, the five
+ratings, 0-60, 0-100 and the quarter-mile time come out as the database has them, or within one frame (1/60 s).
+Quarter-mile and top speed are within 0.02%; braking distances come out up to 3% longer than the database's, and cornering grip within
+0.4%, for reasons not yet known. It takes about a third of a second per car, and works with job lines (P and W were checked).
+
+The car's class from this routine isn't printed: use `piclass.py` on the PI.
+
 ### For research
 
 Environment variables that change what it does:
 
 | Variable | Effect |
 |---|---|
+| `ORACLE_STATS=1` | Also runs the game's performance test on each car (see above). |
 | `ORACLE_MEDIA=<folder>` | The folder holding `media`, instead of the exe's folder. |
 | `ORACLE_VERBOSE=1` or `2` | Files read and the settings count; with 2, every SQL statement. |
 | `ORACLE_PROBE=1` | Prints the car's mass, gears and grip, braking, drive and drag at 7 speeds instead of the lap. |
