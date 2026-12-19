@@ -1,0 +1,2812 @@
+[
+{
+"key": "TimeScale",
+"offset": 0,
+"type": "f"
+},
+{
+"key": "SlowMotionTimeScale",
+"offset": 4,
+"type": "f"
+},
+{
+"key": "TempAffectFrictionScale",
+"offset": 8,
+"type": "f"
+},
+{
+"key": "PressureAffectFrictionScale",
+"offset": 12,
+"type": "f"
+},
+{
+"key": "WearAffectFrictionScale",
+"offset": 16,
+"type": "f"
+},
+{
+"key": "CamberAffectFrictionScale",
+"offset": 20,
+"type": "f"
+},
+{
+"key": "AltCamberAffectFrictionScale",
+"offset": 24,
+"type": "f"
+},
+{
+"key": "SkidGraphicsFricCircleMin",
+"offset": 28,
+"type": "f"
+},
+{
+"key": "SkidGraphicsFricCircleMax",
+"offset": 32,
+"type": "f"
+},
+{
+"key": "SkidAudioFricCircleMin",
+"offset": 36,
+"type": "f"
+},
+{
+"key": "SkidAudioFricCircleMax",
+"offset": 40,
+"type": "f"
+},
+{
+"key": "StabilityManageSpeed",
+"offset": 44,
+"type": "f"
+},
+{
+"key": "TractionControlSpeed",
+"offset": 48,
+"type": "f"
+},
+{
+"key": "TCSFullEffectFricDiff",
+"offset": 52,
+"type": "f"
+},
+{
+"key": "WetTCSFullEffectFricDiff",
+"offset": 56,
+"type": "f"
+},
+{
+"key": "EngineRPMInfluenceAudioTurbine",
+"offset": 60,
+"type": "f"
+},
+{
+"key": "ShiftReversePause",
+"offset": 64,
+"type": "f"
+},
+{
+"key": "RacingLineFricDist0",
+"offset": 68,
+"type": "f"
+},
+{
+"key": "RacingLineFricDist1",
+"offset": 72,
+"type": "f"
+},
+{
+"key": "RacingLineFricScale0",
+"offset": 76,
+"type": "f"
+},
+{
+"key": "RacingLineFricScale1",
+"offset": 80,
+"type": "f"
+},
+{
+"key": "CarGravityScale",
+"offset": 84,
+"type": "f"
+},
+{
+"key": "AirbornGravityScale",
+"offset": 88,
+"type": "f"
+},
+{
+"key": "PerTireOffGroundGravityScale",
+"offset": 92,
+"type": "f"
+},
+{
+"key": "StartingClutchOutRPMFrac0",
+"offset": 96,
+"type": "f"
+},
+{
+"key": "StartingClutchOutRPMFrac1",
+"offset": 100,
+"type": "f"
+},
+{
+"key": "ACSGlobalClutchInTime",
+"offset": 104,
+"type": "f"
+},
+{
+"key": "ACSGlobalClutchOutTime",
+"offset": 108,
+"type": "f"
+},
+{
+"key": "ACSGlobalShiftTime",
+"offset": 112,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleRWD",
+"offset": 116,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleFWD",
+"offset": 120,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleAWD",
+"offset": 124,
+"type": "f"
+},
+{
+"key": "WetTCSFullSteerSlipScaleRWD",
+"offset": 128,
+"type": "f"
+},
+{
+"key": "WetTCSFullSteerSlipScaleFWD",
+"offset": 132,
+"type": "f"
+},
+{
+"key": "WetTCSFullSteerSlipScaleAWD",
+"offset": 136,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleRWDAI",
+"offset": 152,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleFWDAI",
+"offset": 156,
+"type": "f"
+},
+{
+"key": "TCSFullSteerSlipScaleAWDAI",
+"offset": 160,
+"type": "f"
+},
+{
+"key": "SlopeGripDropStartsYY",
+"offset": 140,
+"type": "f"
+},
+{
+"key": "SlopeGripDropCompleteYY",
+"offset": 144,
+"type": "f"
+},
+{
+"key": "SlopeGripDropMaximumProportion",
+"offset": 148,
+"type": "f"
+},
+{
+"key": "ABSDurationAI",
+"offset": 164,
+"type": "f"
+},
+{
+"key": "BrakePressureMaxPercentFrontOrRear",
+"offset": 168,
+"type": "f"
+},
+{
+"key": "BrakeBiasOffsetRear",
+"offset": 172,
+"type": "f"
+},
+{
+"key": "NoABSBrakeTravel",
+"offset": 176,
+"type": "f"
+},
+{
+"key": "NoABSDisableTime",
+"offset": 180,
+"type": "f"
+},
+{
+"key": "NoABSSlipDefFrontNoSteer",
+"offset": 184,
+"type": "f"
+},
+{
+"key": "NoABSSlipDefFrontFullSteer",
+"offset": 188,
+"type": "f"
+},
+{
+"key": "NoABSSlipDefRearNoSteer",
+"offset": 192,
+"type": "f"
+},
+{
+"key": "NoABSSlipDefRearFullSteer",
+"offset": 196,
+"type": "f"
+},
+{
+"key": "FullThrottleShiftDownSafetyScale",
+"offset": 200,
+"type": "f"
+},
+{
+"key": "TrafficCarObjObjCollTorqueScaleYaw",
+"offset": 228,
+"type": "f"
+},
+{
+"key": "TrafficCarObjObjCollTorqueScalePitch",
+"offset": 232,
+"type": "f"
+},
+{
+"key": "TrafficCarObjObjCollTorqueScaleRoll",
+"offset": 236,
+"type": "f"
+},
+{
+"key": "CarObjSmashableCollTorqueScaleYaw",
+"offset": 216,
+"type": "f"
+},
+{
+"key": "CarObjSmashableCollTorqueScalePitch",
+"offset": 220,
+"type": "f"
+},
+{
+"key": "CarObjSmashableCollTorqueScaleRoll",
+"offset": 224,
+"type": "f"
+},
+{
+"key": "CarObjObjCollTorqueScaleYaw",
+"offset": 204,
+"type": "f"
+},
+{
+"key": "CarObjObjCollTorqueScalePitch",
+"offset": 208,
+"type": "f"
+},
+{
+"key": "CarObjObjCollTorqueScaleRoll",
+"offset": 212,
+"type": "f"
+},
+{
+"key": "CarObjWorldCollTorqueScaleYaw",
+"offset": 240,
+"type": "f"
+},
+{
+"key": "CarObjWorldCollTorqueScalePitch",
+"offset": 244,
+"type": "f"
+},
+{
+"key": "CarObjWorldCollTorqueScaleRoll",
+"offset": 248,
+"type": "f"
+},
+{
+"key": "HumanCarAICarCollVelDiff0",
+"offset": 252,
+"type": "f"
+},
+{
+"key": "HumanCarAICarCollYawTorqueScale0",
+"offset": 256,
+"type": "f"
+},
+{
+"key": "HumanCarAICarCollVelDiff1",
+"offset": 260,
+"type": "f"
+},
+{
+"key": "HumanCarAICarCollYawTorqueScale1",
+"offset": 264,
+"type": "f"
+},
+{
+"key": "NormRearSlipAngleToCountersteer",
+"offset": 268,
+"type": "f"
+},
+{
+"key": "SteeringFrictionMaxedOutDef",
+"offset": 272,
+"type": "f"
+},
+{
+"key": "SteerDefCountersteerRate",
+"offset": 276,
+"type": "f"
+},
+{
+"key": "SteerDefDynSteerFindPeakRate",
+"offset": 280,
+"type": "f"
+},
+{
+"key": "SteerFrictionClamp",
+"offset": 284,
+"type": "f"
+},
+{
+"key": "CockpitCamZOffset",
+"offset": 288,
+"type": "f"
+},
+{
+"key": "RevLimitEngineDamageAmount",
+"offset": 292,
+"type": "f"
+},
+{
+"key": "EngineDamageLevelStartSputter",
+"offset": 296,
+"type": "f"
+},
+{
+"key": "EngineDamageMaxSputtersPerSec",
+"offset": 300,
+"type": "f"
+},
+{
+"key": "FuelPerHorsepowerHour",
+"offset": 304,
+"type": "f"
+},
+{
+"key": "MinFuelBurnPerHour",
+"offset": 308,
+"type": "f"
+},
+{
+"key": "CarCollisionMinDistAboveGround",
+"offset": 312,
+"type": "f"
+},
+{
+"key": "CarBoundingBoxMinDistAboveGround",
+"offset": 316,
+"type": "f"
+},
+{
+"key": "CarBoundingBoxMaxDistAboveGround",
+"offset": 320,
+"type": "f"
+},
+{
+"key": "CarObjDamageScale",
+"offset": 324,
+"type": "f"
+},
+{
+"key": "FricCamberOffsetFric0",
+"offset": 328,
+"type": "f"
+},
+{
+"key": "FricCamberOffsetFric1",
+"offset": 332,
+"type": "f"
+},
+{
+"key": "FricCamberOffsetCamber1",
+"offset": 336,
+"type": "f"
+},
+{
+"key": "CamberOffsetHackForTempCalcs",
+"offset": 340,
+"type": "f"
+},
+{
+"key": "ABSOffBrakingFrictionScale",
+"offset": 344,
+"type": "f"
+},
+{
+"key": "ClutchWearSpeed",
+"offset": 348,
+"type": "f"
+},
+{
+"key": "RotorTempHeat",
+"offset": 352,
+"type": "f"
+},
+{
+"key": "RotorTempCoolAlways",
+"offset": 356,
+"type": "f"
+},
+{
+"key": "RotorTempCoolWithVel",
+"offset": 360,
+"type": "f"
+},
+{
+"key": "HighSpeedDragSpeed0MetersSec",
+"offset": 364,
+"type": "f"
+},
+{
+"key": "HighSpeedDragSpeed1MetersSec",
+"offset": 368,
+"type": "f"
+},
+{
+"key": "HighSpeedDragScale0",
+"offset": 372,
+"type": "f"
+},
+{
+"key": "HighSpeedDragScale1",
+"offset": 376,
+"type": "f"
+},
+{
+"key": "ShiftTimeScaleManualTrans",
+"offset": 380,
+"type": "f"
+},
+{
+"key": "ShiftRPMScaleAutomaticTrans",
+"offset": 384,
+"type": "f"
+},
+{
+"key": "AmountIntoBumpstopsToCauseDamage",
+"offset": 388,
+"type": "f"
+},
+{
+"key": "TimeInBumpstopsToCauseDamage",
+"offset": 392,
+"type": "f"
+},
+{
+"key": "BumpstopDamagePerSec",
+"offset": 396,
+"type": "f"
+},
+{
+"key": "BumpstopFrictionScale",
+"offset": 400,
+"type": "f"
+},
+{
+"key": "MaxVelDepCoeffVel",
+"offset": 404,
+"type": "f"
+},
+{
+"key": "MaxForwardVelShiftReverseMPH",
+"offset": 408,
+"type": "f"
+},
+{
+"key": "MaxForwardSpeedMphToAutoEnterReverse",
+"offset": 412,
+"type": "f"
+},
+{
+"key": "CarPhysicsUpdateHz",
+"offset": 416,
+"type": "i"
+},
+{
+"key": "PhysicsMinUpdateHz",
+"offset": 420,
+"type": "i"
+},
+{
+"key": "NumUpdatesToSkipSurfaceBumps",
+"offset": 424,
+"type": "i"
+},
+{
+"key": "UseVertexNormals",
+"offset": null,
+"type": "b"
+},
+{
+"key": "CollisionBiasTraffic",
+"offset": 2216,
+"type": "f"
+},
+{
+"key": "CollisionBiasStationaryTraffic",
+"offset": 2228,
+"type": "f"
+},
+{
+"key": "CollisionBiasAI",
+"offset": 2220,
+"type": "f"
+},
+{
+"key": "SteeringLinearity",
+"offset": 2232,
+"type": "f"
+},
+{
+"key": "SteeringLinearity25",
+"offset": 2236,
+"type": "f"
+},
+{
+"key": "SteeringLinearity50",
+"offset": 2240,
+"type": "f"
+},
+{
+"key": "SteeringLinearity75",
+"offset": 2244,
+"type": "f"
+},
+{
+"key": "CollisionBiasAIInRace",
+"offset": 2224,
+"type": "f"
+},
+{
+"key": "PlayerTorqueScale",
+"offset": 2124,
+"type": "f"
+},
+{
+"key": "TrafficTorqueScale",
+"offset": 2128,
+"type": "f"
+},
+{
+"key": "RaceCarTorqueScale",
+"offset": 2132,
+"type": "f"
+},
+{
+"key": "RaceCarTorqueScaleInRace",
+"offset": 2136,
+"type": "f"
+},
+{
+"key": "RaceCarTorqueScaleVsTrafficInRace",
+"offset": 2140,
+"type": "f"
+},
+{
+"key": "SmokeSpeedScale",
+"offset": 432,
+"type": "f"
+},
+{
+"key": "InAirStabilisationYawStrength",
+"offset": 436,
+"type": "f"
+},
+{
+"key": "InAirStabilisationYawDamping",
+"offset": 440,
+"type": "f"
+},
+{
+"key": "InAirStabilisationPitchStrength",
+"offset": 444,
+"type": "f"
+},
+{
+"key": "InAirStabilisationPitchDamping",
+"offset": 448,
+"type": "f"
+},
+{
+"key": "YawMaxAngleForTCS",
+"offset": 2148,
+"type": "f"
+},
+{
+"key": "YawMinAngleForTCS",
+"offset": 2152,
+"type": "f"
+},
+{
+"key": "WetYawMaxAngleForTCS",
+"offset": 2156,
+"type": "f"
+},
+{
+"key": "WetYawMinAngleForTCS",
+"offset": 2160,
+"type": "f"
+},
+{
+"key": "InAirScoreReductionRate",
+"offset": 452,
+"type": "f"
+},
+{
+"key": "InAirScoreIncreaseRate",
+"offset": 456,
+"type": "f"
+},
+{
+"key": "InAirScoreReductionRatePDLC",
+"offset": 460,
+"type": "f"
+},
+{
+"key": "InAirScoreIncreaseRatePDLC",
+"offset": 464,
+"type": "f"
+},
+{
+"key": "SuspensionTorqueMultiplierBase",
+"offset": 476,
+"type": "f"
+},
+{
+"key": "SuspensionTorqueMultiplierPerInAirScore",
+"offset": 480,
+"type": "f"
+},
+{
+"key": "OnGroundVerticalSmoothingRate",
+"offset": 468,
+"type": "f"
+},
+{
+"key": "InAirVerticalSmoothingRate",
+"offset": 472,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftSpeed0",
+"offset": 484,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartZFade0",
+"offset": 488,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartZBox0",
+"offset": 492,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftEndZFadeBox0",
+"offset": 496,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartXFadeCarWidthScale0",
+"offset": 500,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftEndXFadeCarWidthScale0",
+"offset": 504,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftSpeed1",
+"offset": 508,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartZFade1",
+"offset": 512,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartZBox1",
+"offset": 516,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftEndZFadeBox1",
+"offset": 520,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftStartXFadeCarWidthScale1",
+"offset": 524,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftEndXFadeCarWidthScale1",
+"offset": 528,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFormulaDownforceWeight",
+"offset": 532,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFormulaDragWeight",
+"offset": 536,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFormulaResult0",
+"offset": 540,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFrontDragScale0",
+"offset": 544,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingBodyDragScale0",
+"offset": 548,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingRearDragScale0",
+"offset": 552,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFrontDownforceScale0",
+"offset": 556,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingRearDownforceScale0",
+"offset": 560,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFormulaResult1",
+"offset": 564,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFrontDragScale1",
+"offset": 568,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingBodyDragScale1",
+"offset": 572,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingRearDragScale1",
+"offset": 576,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingFrontDownforceScale1",
+"offset": 580,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftFollowingRearDownforceScale1",
+"offset": 584,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftLeadingFrontDragScale",
+"offset": 588,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftLeadingBodyDragScale",
+"offset": 592,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftLeadingRearDragScale",
+"offset": 596,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftLeadingFrontDownforceScale",
+"offset": 600,
+"type": "f"
+},
+{
+"key": "Drafting\\DraftLeadingRearDownforceScale",
+"offset": 604,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneFinalDriveRatioMin",
+"offset": 608,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneFinalDriveRatioMax",
+"offset": 612,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneGearRatioMin",
+"offset": 616,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneGearRatioMax",
+"offset": 620,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneHandbrakePressureMin",
+"offset": 624,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneHandbrakePressureMax",
+"offset": 628,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneABSReleasePointMin",
+"offset": 632,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneABSReleasePointMax",
+"offset": 636,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneABSDurationMin",
+"offset": 640,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneABSDurationMax",
+"offset": 644,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneDiffTorqueSplitMin",
+"offset": 648,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneDiffTorqueSplitMax",
+"offset": 652,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneSTMScaleMin",
+"offset": 656,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneSTMScaleMax",
+"offset": 660,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneTCSSlipDefMin",
+"offset": 664,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneTCSSlipDefMax",
+"offset": 668,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneTirePressureMin",
+"offset": 672,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneTirePressureMax",
+"offset": 676,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneCamberMin",
+"offset": 680,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneCamberMax",
+"offset": 684,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneToeMin",
+"offset": 688,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneToeMax",
+"offset": 692,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneCasterMin",
+"offset": 696,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneCasterMax",
+"offset": 700,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneBrakePressureMin",
+"offset": 704,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneBrakePressureMax",
+"offset": 708,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneLSDTorqueMin",
+"offset": 712,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneLSDTorqueMax",
+"offset": 716,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneLSDTorqueMaxDecel",
+"offset": 720,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneGasTankFillMin",
+"offset": 724,
+"type": "f"
+},
+{
+"key": "CarTuning\\TuneGasTankFillMax",
+"offset": 728,
+"type": "f"
+},
+{
+"key": "WindInstability\\IsOn",
+"offset": 732,
+"type": "b"
+},
+{
+"key": "WindInstability\\Speed0",
+"offset": 736,
+"type": "f"
+},
+{
+"key": "WindInstability\\Speed1",
+"offset": 740,
+"type": "f"
+},
+{
+"key": "WindInstability\\Freq0",
+"offset": 744,
+"type": "f"
+},
+{
+"key": "WindInstability\\Freq1",
+"offset": 748,
+"type": "f"
+},
+{
+"key": "WindInstability\\Duration0",
+"offset": 752,
+"type": "f"
+},
+{
+"key": "WindInstability\\Duration1",
+"offset": 756,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceXMin1",
+"offset": 760,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceXMax1",
+"offset": 764,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceYMin1",
+"offset": 768,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceYMax1",
+"offset": 772,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceZMin1",
+"offset": 776,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceZMax1",
+"offset": 780,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceAppliedNormXMin",
+"offset": 784,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceAppliedNormXMax",
+"offset": 788,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceAppliedNormZMin",
+"offset": 792,
+"type": "f"
+},
+{
+"key": "WindInstability\\ForceAppliedNormZMax",
+"offset": 796,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\IsOn",
+"offset": 800,
+"type": "b"
+},
+{
+"key": "SlidingInstability\\Friction0",
+"offset": 804,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\Friction1",
+"offset": 808,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\Duration0",
+"offset": 812,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\Duration1",
+"offset": 816,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\DurationRandScale",
+"offset": 820,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\Scale1",
+"offset": 824,
+"type": "f"
+},
+{
+"key": "SlidingInstability\\CarBodyEffectScale",
+"offset": 828,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\FractionGoalPerSec",
+"offset": 832,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\MaxDegreePerSec",
+"offset": 836,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\SteeringFractionGoalPerSec",
+"offset": 840,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\SteeringMaxDegreePerSec",
+"offset": 844,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\ScaleSteeringWheelSpeedMPH0",
+"offset": 848,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\ScaleSteeringWheelSpeedMPH1",
+"offset": 852,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\ScaleSteeringWheelAngle0",
+"offset": 856,
+"type": "f"
+},
+{
+"key": "GraphicsSteeringFilter\\ScaleSteeringWheelAngle1",
+"offset": 860,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalLockOn",
+"offset": 864,
+"type": "b"
+},
+{
+"key": "GimbalLock\\GimbalCosAngle0",
+"offset": 868,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalCosAngle1",
+"offset": 872,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalSpringK",
+"offset": 876,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalSpringDCompress",
+"offset": 880,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalSpringDRebound",
+"offset": 884,
+"type": "f"
+},
+{
+"key": "GimbalLock\\GimbalAngImpulseElasticity",
+"offset": 888,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleInput0",
+"offset": 892,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleInput1",
+"offset": 896,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleInput2",
+"offset": 900,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleInput3",
+"offset": 904,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleOutput0",
+"offset": 908,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleOutput1",
+"offset": 912,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleOutput2",
+"offset": 916,
+"type": "f"
+},
+{
+"key": "BrakeInputScale\\BrakeInputScaleOutput3",
+"offset": 920,
+"type": "f"
+},
+{
+"key": "ControllerDelays\\AccelDelaySpeed",
+"offset": 924,
+"type": "f"
+},
+{
+"key": "ControllerDelays\\BrakeDelaySpeed",
+"offset": 928,
+"type": "f"
+},
+{
+"key": "ControllerDelays\\HandBrakeDelaySpeed",
+"offset": 932,
+"type": "f"
+},
+{
+"key": "Networking\\PushBackModifier",
+"offset": 936,
+"type": "f"
+},
+{
+"key": "Networking\\ImpulseModifier",
+"offset": 940,
+"type": "f"
+},
+{
+"key": "Networking\\AngularModifier",
+"offset": 944,
+"type": "f"
+},
+{
+"key": "Networking\\RemotePushbackFrameScale",
+"offset": 948,
+"type": "f"
+},
+{
+"key": "Networking\\RemotePushbackLengthClamp",
+"offset": 952,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueShouldSmooth",
+"offset": 956,
+"type": "b"
+},
+{
+"key": "SteerTorque\\SteerTorqueSmoothSpringK",
+"offset": 960,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueClamp",
+"offset": 964,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerAccelGees0",
+"offset": 968,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerAccelGees1",
+"offset": 972,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerAccelGeesTorque0",
+"offset": 976,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerAccelGeesTorque1",
+"offset": 980,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerTorqueClamp",
+"offset": 984,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerLagSpeedAccel",
+"offset": 988,
+"type": "f"
+},
+{
+"key": "SteerTorque\\TorqueSteerLagSpeedDecel",
+"offset": 992,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseNormSA0",
+"offset": 996,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseNormSA1",
+"offset": 1000,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseNormSA2",
+"offset": 1004,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseDuration0",
+"offset": 1008,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseDuration1",
+"offset": 1012,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseDuration2",
+"offset": 1016,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseSize0",
+"offset": 1020,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseSize1",
+"offset": 1024,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseSize2",
+"offset": 1028,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorquePeakNoiseMaxVel",
+"offset": 1032,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPos0",
+"offset": 1036,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPos1",
+"offset": 1040,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPosScale0",
+"offset": 1044,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPosScale1",
+"offset": 1048,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPosScaleRearSlip0",
+"offset": 1052,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueWheelPosScaleRearSlip1",
+"offset": 1056,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueNormSlipVelClamp",
+"offset": 1060,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueNormSlipAnglePredictTime",
+"offset": 1064,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueSameDirDamping0",
+"offset": 1068,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueSameDirDamping1",
+"offset": 1072,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueSameDirDampingSteerVel0",
+"offset": 1076,
+"type": "f"
+},
+{
+"key": "SteerTorque\\SteerTorqueSameDirDampingSteerVel1",
+"offset": 1080,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\SpeedScaleSpeed0",
+"offset": 1084,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\SpeedScaleSpeed1",
+"offset": 1088,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\SpeedScaleOutput0",
+"offset": 1092,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\SpeedScaleOutput1",
+"offset": 1096,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\TorqueScaleTorque0",
+"offset": 1100,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\TorqueScaleTorque1",
+"offset": 1104,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\TorqueScaleOutput0",
+"offset": 1108,
+"type": "f"
+},
+{
+"key": "EngineTorqueBodyRoll\\TorqueScaleOutput1",
+"offset": 1112,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringSideWallHeightInput0",
+"offset": 1228,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringSideWallHeightInput1",
+"offset": 1232,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringSideWallHeightOutput0",
+"offset": 1236,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringSideWallHeightOutput1",
+"offset": 1240,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestLoadKgInput0",
+"offset": 1244,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestLoadKgInput1",
+"offset": 1248,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestLoadKgOutput0",
+"offset": 1252,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestLoadKgOutput1",
+"offset": 1256,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTirePressureInput0",
+"offset": 1260,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTirePressureInput1",
+"offset": 1264,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTirePressureOutput0",
+"offset": 1268,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTirePressureOutput1",
+"offset": 1272,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringCompoundStiffnessInput0",
+"offset": 1276,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringCompoundStiffnessInput1",
+"offset": 1280,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringCompoundStiffnessOutput0",
+"offset": 1284,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringCompoundStiffnessOutput1",
+"offset": 1288,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTireWidthInput0",
+"offset": 1292,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTireWidthInput1",
+"offset": 1296,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTireWidthOutput0",
+"offset": 1300,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringTireWidthOutput1",
+"offset": 1304,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestCompressionMin",
+"offset": 1308,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringRestCompressionMax",
+"offset": 1312,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringDBump",
+"offset": 1316,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringDRebound",
+"offset": 1320,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringMaxGees",
+"offset": 1324,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringMaxCompression",
+"offset": 1328,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringMinMaxCompression",
+"offset": 1332,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringMaxRestCompressRatio",
+"offset": 1336,
+"type": "f"
+},
+{
+"key": "TireSpringiness\\TireSpringMaxCompressRatio",
+"offset": 1340,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverCarCosAngle0",
+"offset": 1344,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverCarCosAngle1",
+"offset": 1348,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverPhysicsDamageScale0",
+"offset": 1352,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverPhysicsDamageScale1",
+"offset": 1356,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverGraphicsDamageScale0",
+"offset": 2168,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverGraphicsDamageScale1",
+"offset": 2172,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverMinTimeBetweenImpulses",
+"offset": 2176,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverTorqueTime0",
+"offset": 2180,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverTorqueTime1",
+"offset": 2184,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverTorqueAccel0",
+"offset": 2188,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverTorqueAccel1",
+"offset": 2192,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverMaxRollDegSec",
+"offset": 2196,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverAngleStopTime0",
+"offset": 2200,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverAngleStopTime1",
+"offset": 2204,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverAngleStopAngle0",
+"offset": 2208,
+"type": "f"
+},
+{
+"key": "RollOver\\RollOverRecoverAngleStopAngle1",
+"offset": 2212,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\MinSpeedToAccumulateDirtMPH",
+"offset": 2248,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\DistanceToFullDirtMiles",
+"offset": 2252,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\MaxSpeedToAccumulateMudMPH",
+"offset": 2256,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\DistanceToFullMudMiles",
+"offset": 2260,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\TimeToMudClearedSeconds",
+"offset": 2264,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\MaxOffRoadSpeedToRemoveMudMPH",
+"offset": 2268,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\MinSpeedToAccumulateRubberMPH",
+"offset": 2272,
+"type": "f"
+},
+{
+"key": "DirtOilRubber\\DistanceToFullRubberMiles",
+"offset": 2276,
+"type": "f"
+},
+{
+"key": "DroppedParts\\MinNormalMPHToDropPart",
+"offset": 2280,
+"type": "f"
+},
+{
+"key": "DroppedParts\\MinTangentMPHToDropPart",
+"offset": 2284,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\WheelInertiaAdd",
+"offset": 1360,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\WheelInertiaScale",
+"offset": 1364,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\WheelInertiaMinClamp",
+"offset": 1368,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\UnsprungMassAdd",
+"offset": 1372,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\UnsprungMassScale",
+"offset": 1376,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\UnsprungMassMinClamp",
+"offset": 1380,
+"type": "f"
+},
+{
+"key": "WheelMassInertia\\UnsprungMassInstabilityClampScale",
+"offset": 1384,
+"type": "f"
+},
+{
+"key": "Clutch\\ClutchMaxVel",
+"offset": 1388,
+"type": "f"
+},
+{
+"key": "Clutch\\ClutchVelShiftWithoutClutch",
+"offset": 1392,
+"type": "f"
+},
+{
+"key": "Clutch\\ClutchPedalDistBeforeTorqueStarts",
+"offset": 1396,
+"type": "f"
+},
+{
+"key": "Clutch\\ClutchTorqueCurveExponent",
+"offset": 1400,
+"type": "f"
+},
+{
+"key": "Clutch\\ShiftWithoutClutchDamageAmount",
+"offset": 1404,
+"type": "f"
+},
+{
+"key": "Clutch\\ClutchStallTimeout",
+"offset": 1408,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireSidewall0",
+"offset": 1412,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireSidewall1",
+"offset": 1416,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireSidewallScalePeakSASR0",
+"offset": 1420,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireSidewallScalePeakSASR1",
+"offset": 1424,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireClampHeavyPeakSALow",
+"offset": 1428,
+"type": "f"
+},
+{
+"key": "SidewallScalePeakSA\\TireClampHeavyPeakSAHigh",
+"offset": 1432,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput0",
+"offset": 1436,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput1",
+"offset": 1440,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput2",
+"offset": 1444,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput3",
+"offset": 1448,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput4",
+"offset": 1452,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationInput5",
+"offset": 1456,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput0",
+"offset": 1460,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput1",
+"offset": 1464,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput2",
+"offset": 1468,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput3",
+"offset": 1472,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput4",
+"offset": 1476,
+"type": "f"
+},
+{
+"key": "TireDeformation\\TireLateralDeformationOutput5",
+"offset": 1480,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\Mass0KG",
+"offset": 1484,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\Mass1KG",
+"offset": 1488,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\MinVelLengthSqToUseInelasticCollision",
+"offset": 1852,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\InelasticCollisionElasticity",
+"offset": 1856,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\InelasticCollisionFrictionCoeff",
+"offset": 1860,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\BodyBodyPenetrationResolveScale",
+"offset": 1864,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\BodyWorldPenetrationResolveScale",
+"offset": 1868,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMaxAngVelLength",
+"offset": 1872,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinAngVelLengthToBeConsideredMoving",
+"offset": 1876,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinAngVelLengthToStartMoving",
+"offset": 1880,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinVelLengthToBeConsideredMoving",
+"offset": 1884,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinVelLengthToStartMoving",
+"offset": 1888,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinGroundVelToScaleAngVel",
+"offset": 1892,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjAngVelImpulseClampIfMovingSlowly",
+"offset": 1896,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjSleepCountdownDuration",
+"offset": 1900,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMinPushBackSqToStayAwake",
+"offset": 1904,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjPenetrationVelocityPerMeter",
+"offset": 1908,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\CollObjMaxPenetrationVelocity",
+"offset": 1912,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\FrictionImpulseSpeedToStartScalingTowardsZero",
+"offset": 1916,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\FrictionImpulseMaxNormalSpeedClamp",
+"offset": 1920,
+"type": "f"
+},
+{
+"key": "RigidBodySim\\WorldCollPushbackTolerance",
+"offset": 1928,
+"type": "f"
+},
+{
+"key": "MPR\\MPREpsilon",
+"offset": 1932,
+"type": "f"
+},
+{
+"key": "MPR\\MPRTerminationDistance",
+"offset": 1936,
+"type": "f"
+},
+{
+"key": "MPR\\MPRMinVelocityBetweenCMsToSweep",
+"offset": 1940,
+"type": "f"
+},
+{
+"key": "MPR\\MPRMinRelativeVelocityForCarToSweep",
+"offset": 1944,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleCutDuration",
+"offset": 1948,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleCutLevel",
+"offset": 1952,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleCutAudioSpoof",
+"offset": 1956,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\EngineInertia0",
+"offset": 1964,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\EngineInertia1",
+"offset": 1968,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\EngineInertia2",
+"offset": 1972,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleAccel0",
+"offset": 1976,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleAccel1",
+"offset": 1980,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleAccel2",
+"offset": 1984,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleDeccel0",
+"offset": 1988,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleDeccel1",
+"offset": 1992,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\ThrottleDeccel2",
+"offset": 1996,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\MaxRevRangePerSecond0",
+"offset": 2000,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\MaxRevRangePerSecond1",
+"offset": 2004,
+"type": "f"
+},
+{
+"key": "FreeRev\\FreeRev\\MaxRevRangePerSecond2",
+"offset": 2008,
+"type": "f"
+},
+{
+"key": "HackAdjustImpactPosParams\\UseHack",
+"offset": 2016,
+"type": "b"
+},
+{
+"key": "HackAdjustImpactPosParams\\CarBuckFrontImpactBoxZPosDef0",
+"offset": 2020,
+"type": "f"
+},
+{
+"key": "HackAdjustImpactPosParams\\CarBuckFrontImpactBoxZPosDef1",
+"offset": 2024,
+"type": "f"
+},
+{
+"key": "HackAdjustImpactPosParams\\CarBuckFrontImpactYBlendAmount0",
+"offset": 2028,
+"type": "f"
+},
+{
+"key": "HackAdjustImpactPosParams\\CarBuckFrontImpactYBlendAmount1",
+"offset": 2032,
+"type": "f"
+},
+{
+"key": "HackAdjustImpactPosParams\\CarBuckFrontImpactBoxPosYGoal",
+"offset": 2036,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\ImpulseVelMSStart",
+"offset": 2040,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\ImpulseVelMSFull",
+"offset": 2044,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\AngVelStart",
+"offset": 2048,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\AngVelFull",
+"offset": 2052,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\VelMSStart",
+"offset": 2056,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\VelMSFull",
+"offset": 2060,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollDirVsCarForwardStart",
+"offset": 2064,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollDirVsCarForwardFull",
+"offset": 2068,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\YawTorqueScaleCarSpace",
+"offset": 2072,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\PitchTorqueScaleCarSpace",
+"offset": 2076,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\RollTorqueScaleCarSpace",
+"offset": 2080,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\YawTorqueScaleCollSpace",
+"offset": 2084,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\PitchTorqueScaleCollSpace",
+"offset": 2088,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\RollTorqueScaleCollSpace",
+"offset": 2092,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\YVelRandImpulseMin",
+"offset": 2096,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\YVelRandImpulseMax",
+"offset": 2100,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollSpaceYawRandImpulseMax",
+"offset": 2104,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollSpacePitchRandImpulseMin",
+"offset": 2108,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollSpacePitchRandImpulseMax",
+"offset": 2112,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\CollSpaceRollRandImpulseMax",
+"offset": 2116,
+"type": "f"
+},
+{
+"key": "HackLargeImpactLowAngVelCollTorqueScale\\MaxAngVelAddedFromTorqueScales",
+"offset": 2120,
+"type": "f"
+},
+{
+"key": "CameraInput\\PitchAngleSmoothingInterpolant",
+"offset": 2012,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapSteerSpeed0",
+"offset": 1116,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapSteerSpeed1",
+"offset": 1120,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapSteerScale0",
+"offset": 1124,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapSteerScale1",
+"offset": 1128,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapNormSteerInput1",
+"offset": 1132,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapNormSteerOutput1",
+"offset": 1136,
+"type": "f"
+},
+{
+"key": "WheelMapping\\WheelMapCounterSteerScale",
+"offset": 1140,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapSteerSpeed0",
+"offset": 1144,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapSteerSpeed1",
+"offset": 1148,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapSteerScale0",
+"offset": 1152,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapSteerScale1",
+"offset": 1156,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapNormSteerInput1",
+"offset": 1160,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapNormSteerOutput1",
+"offset": 1164,
+"type": "f"
+},
+{
+"key": "WheelMapping900Degree\\WheelMapCounterSteerScale",
+"offset": 1168,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapSteerSpeed0",
+"offset": 1172,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapSteerSpeed1",
+"offset": 1176,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapSteerScale0",
+"offset": 1180,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapSteerScale1",
+"offset": 1184,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapNormSteerInput1",
+"offset": 1188,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapNormSteerOutput1",
+"offset": 1192,
+"type": "f"
+},
+{
+"key": "WheelMappingSimSteer\\WheelMapCounterSteerScale",
+"offset": 1196,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapSteerSpeed0",
+"offset": 1200,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapSteerSpeed1",
+"offset": 1204,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapSteerScale0",
+"offset": 1208,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapSteerScale1",
+"offset": 1212,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapNormSteerInput1",
+"offset": 1216,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapNormSteerOutput1",
+"offset": 1220,
+"type": "f"
+},
+{
+"key": "WheelMapping900DegreeSimSteer\\WheelMapCounterSteerScale",
+"offset": 1224,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\CosYawAngle0",
+"offset": 1492,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\CosYawAngle1",
+"offset": 1496,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\TurnScale0",
+"offset": 1500,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\WetTurnScale0",
+"offset": 1532,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\StraightenScale0",
+"offset": 1504,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\WetStraightenScale0",
+"offset": 1536,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\TurnClamp0",
+"offset": 1508,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\StraightenClamp0",
+"offset": 1512,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\TurnScale1",
+"offset": 1516,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\WetTurnScale1",
+"offset": 1540,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\StraightenScale1",
+"offset": 1520,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\WetStraightenScale1",
+"offset": 1544,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\TurnClamp1",
+"offset": 1524,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists0\\StraightenClamp1",
+"offset": 1528,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\CosYawAngle0",
+"offset": 1552,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\CosYawAngle1",
+"offset": 1556,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\TurnScale0",
+"offset": 1560,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\WetTurnScale0",
+"offset": 1592,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\StraightenScale0",
+"offset": 1564,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\WetStraightenScale0",
+"offset": 1596,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\TurnClamp0",
+"offset": 1568,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\StraightenClamp0",
+"offset": 1572,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\TurnScale1",
+"offset": 1576,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\WetTurnScale1",
+"offset": 1600,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\StraightenScale1",
+"offset": 1580,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\WetStraightenScale1",
+"offset": 1604,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\TurnClamp1",
+"offset": 1584,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\WithAssists1\\StraightenClamp1",
+"offset": 1588,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\CosYawAngle0",
+"offset": 1612,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\CosYawAngle1",
+"offset": 1616,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\TurnScale0",
+"offset": 1620,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\WetTurnScale0",
+"offset": 1652,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\StraightenScale0",
+"offset": 1624,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\WetStraightenScale0",
+"offset": 1656,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\TurnClamp0",
+"offset": 1628,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\StraightenClamp0",
+"offset": 1632,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\TurnScale1",
+"offset": 1636,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\WetTurnScale1",
+"offset": 1660,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\StraightenScale1",
+"offset": 1640,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\WetStraightenScale1",
+"offset": 1664,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\TurnClamp1",
+"offset": 1644,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists0\\StraightenClamp1",
+"offset": 1648,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\CosYawAngle0",
+"offset": 1672,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\CosYawAngle1",
+"offset": 1676,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\TurnScale0",
+"offset": 1680,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\WetTurnScale0",
+"offset": 1712,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\StraightenScale0",
+"offset": 1684,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\WetStraightenScale0",
+"offset": 1716,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\TurnClamp0",
+"offset": 1688,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\StraightenClamp0",
+"offset": 1692,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\TurnScale1",
+"offset": 1696,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\WetTurnScale1",
+"offset": 1720,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\StraightenScale1",
+"offset": 1700,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\WetStraightenScale1",
+"offset": 1724,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\TurnClamp1",
+"offset": 1704,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\NoAssists1\\StraightenClamp1",
+"offset": 1708,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\CosYawAngle0",
+"offset": 1732,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\CosYawAngle1",
+"offset": 1736,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\TurnScale0",
+"offset": 1740,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\WetTurnScale0",
+"offset": 1772,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\StraightenScale0",
+"offset": 1744,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\WetStraightenScale0",
+"offset": 1776,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\TurnClamp0",
+"offset": 1748,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\StraightenClamp0",
+"offset": 1752,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\TurnScale1",
+"offset": 1756,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\WetTurnScale1",
+"offset": 1780,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\StraightenScale1",
+"offset": 1760,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\WetStraightenScale1",
+"offset": 1784,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\TurnClamp1",
+"offset": 1764,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering0\\StraightenClamp1",
+"offset": 1768,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\CosYawAngle0",
+"offset": 1792,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\CosYawAngle1",
+"offset": 1796,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\TurnScale0",
+"offset": 1800,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\WetTurnScale0",
+"offset": 1832,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\StraightenScale0",
+"offset": 1804,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\WetStraightenScale0",
+"offset": 1836,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\TurnClamp0",
+"offset": 1808,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\StraightenClamp0",
+"offset": 1812,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\TurnScale1",
+"offset": 1816,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\WetTurnScale1",
+"offset": 1840,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\StraightenScale1",
+"offset": 1820,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\WetStraightenScale1",
+"offset": 1844,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\TurnClamp1",
+"offset": 1824,
+"type": "f"
+},
+{
+"key": "FrictionTorqueMod\\SimulationSteering1\\StraightenClamp1",
+"offset": 1828,
+"type": "f"
+}
+]

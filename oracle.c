@@ -515,21 +515,46 @@ int main(int argc, char **argv) {
     InitializeCriticalSection((CRITICAL_SECTION *)(g_dbobj + 0x18));
 
     /* track */
-    static PIInputs in; static float segs[64][8]; int n = 0;
+    /* track.txt (make_inputs.py writes it from PI.xml): the width, then optional "min", "max", "friction", "corner",
+       "straight", "laptime" (FWD RWD AWD) and "gears" (RedlineSpeedMPH each) lines, and one "straight radius angle"
+       line per segment. Lines left out keep the stock PI.xml's values below. */
+    static PIInputs in; static float segs[64][8]; int n = 0, have_width = 0;
+    float mph[8] = {44, 72, 100, 131, 155, 180, 215, 255}; unsigned ngears = 8;
+    in.min_t = 138; in.max_t = 243;
+    in.track_fric = 1;   /* the stock PI.xml has none: the ctor default (0x1410428E0) */
+    in.corner[0] = 0.91f; in.corner[1] = 0.85f; in.corner[2] = 1.0f;
+    for (int i = 0; i < 3; i++) in.straight[i] = in.laptime[i] = 1.0f;
     FILE *t = fopen(argv[3], "r");
-    fscanf(t, "%f", &in.width);
-    while (n < 64 && fscanf(t, "%f %f %f", &segs[n][0], &segs[n][1], &segs[n][2]) == 3) {
+    if (!t) { fprintf(stderr, "no track file %s\n", argv[3]); return 2; }
+    char tl[512];
+    while (fgets(tl, sizeof tl, t)) {
+        float a[8]; char key[16]; int k = 0;
+        if (sscanf(tl, " %15[a-z]", key) == 1) {
+            char *p = strstr(tl, key) + strlen(key), *e;
+            for (float v; k < 8 && (v = strtof(p, &e), e != p); p = e) a[k++] = v;
+            if (!strcmp(key, "min") && k == 1) in.min_t = a[0];
+            else if (!strcmp(key, "max") && k == 1) in.max_t = a[0];
+            else if (!strcmp(key, "friction") && k == 1) in.track_fric = a[0];
+            else if (!strcmp(key, "corner") && k == 3) memcpy(in.corner, a, sizeof in.corner);
+            else if (!strcmp(key, "straight") && k == 3) memcpy(in.straight, a, sizeof in.straight);
+            else if (!strcmp(key, "laptime") && k == 3) memcpy(in.laptime, a, sizeof in.laptime);
+            else if (!strcmp(key, "gears") && k >= 1) { ngears = (unsigned)k; memcpy(mph, a, k * sizeof *a); }
+            else { fprintf(stderr, "%s: can't read the line: %s", argv[3], tl); return 2; }
+            continue;
+        }
+        k = sscanf(tl, "%f %f %f", &a[0], &a[1], &a[2]);
+        if (k <= 0) continue;
+        if (k == 1 && !have_width) { in.width = a[0]; have_width = 1; continue; }
+        if (k != 3 || !have_width || n == 64) { fprintf(stderr, "%s: can't read the line: %s", argv[3], tl); return 2; }
+        segs[n][0] = a[0]; segs[n][1] = a[1]; segs[n][2] = a[2];
         ((segfn)AT(0x141045BE0))(segs[n], in.width); n++;
     }
     fclose(t);
+    if (!n) { fprintf(stderr, "%s: no track segments\n", argv[3]); return 2; }
     for (int i = 0; i < n; i++) { segs[i][0] -= segs[(i + n - 1) % n][7]; if (segs[i][0] < 50.0f) segs[i][0] = 50.0f; }
     in.seg_begin = segs[0]; in.seg_end = in.seg_cap = segs[n];
-    in.min_t = 138; in.max_t = 243;
-    float mph[8] = {44, 72, 100, 131, 155, 180, 215, 255};
-    for (int i = 0; i < 8; i++) in.gears[i] = mph[i] * 0.44703999161720276f;
-    in.ngears = 8; in.track_fric = 1;   /* PI.xml has none: the ctor default (0x1410428E0) */
-    in.corner[0] = 0.91f; in.corner[1] = 0.85f; in.corner[2] = 1.0f;
-    for (int i = 0; i < 3; i++) in.straight[i] = in.laptime[i] = 1.0f;
+    for (unsigned i = 0; i < ngears; i++) in.gears[i] = mph[i] * 0.44703999161720276f;
+    in.ngears = ngears;
 
     ((void (*)(void))AT(0x1412BFAB0))();         /* the physics factory (global 0x14367BAB8) */
     {   /* the physics materials (global 0x14365D708), as CForza's start-up does at 0x140F656BD */

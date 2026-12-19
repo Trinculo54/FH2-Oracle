@@ -74,15 +74,25 @@ Run up to about 100 cars per process: memory is never freed, so very long runs f
   it out with default settings.)
 - **W**: the wheel id (`List_Wheels`), with P only. -1 or none is the car's stock wheel.
 
-### Inputs
+### Inputs from your install
 
-- `inputs\track.txt`: the PI lap from the game's `media\physics\PI.xml`: the track width, then one line per segment
-  (straight length, corner radius, corner angle). The rest of PI.xml's numbers (time limits, gear speeds, the
-  drivetrain scales) are built into `oracle.c` with the stock values.
-- `inputs\settings.txt`: the physics settings as the stock `media\physics\PhysicsSettings.ini` sets them, as
-  `offset type value` lines (offsets into the game's physics settings object; type `i` values are the raw 32 bits).
+`inputs\` holds the stock game's two input files. If your install changes `PI.xml` or `PhysicsSettings.ini` (a mod
+can put its own in `mediaoverride`), make inputs from your install instead, with Python 3:
 
-Both are the stock game's. If your install changes PI.xml or PhysicsSettings.ini, these files need to match it.
+```
+python make_inputs.py "<game folder>" my-inputs
+oracle.exe "<game folder>\forza_durango_release_final.exe" <database> my-inputs\track.txt my-inputs\settings.txt 247
+```
+
+`make_inputs.py` takes each file from the first of `mediaoverride`, `mediapc` and `media` that has it, the order the
+game reads them in, and reads it the way the game does:
+
+- `track.txt`, from PI.xml: the track width; then `min`, `max` (the PI time limits), `friction`, `corner`, `straight`
+  and `laptime` (FWD, RWD, AWD) and `gears` (each gear's redline speed in mph); then one line per segment (straight
+  length, corner radius, corner angle). The oracle uses the stock values for any of the named lines left out.
+- `settings.txt`: one `offset type value ; key` line for each setting the ini sets. The oracle starts from the
+  game's own defaults and applies these on top, as the game does. The key names, offsets and types are in
+  `settings_keys.json`, read from the game's settings code.
 
 ### For research
 
